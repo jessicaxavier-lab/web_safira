@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Safira - Seu portal de utilidades</title>
+    
+    <!-- Meta tags SEO -->
+    <meta name="description" content="Portal de notícias, vagas e utilidades para sua cidade.">
+    <meta name="keywords" content="notícias, empregos, utilidades, serviços locais">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="Web Safira">
+    <meta property="og:description" content="Seu portal de utilidades e serviços locais.">
+    <meta property="og:type" content="website">
+    
+    <!-- CSS (ARQUIVO SEPARADO) -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+</head>
+<body>
+    
+    <!-- ============================================ -->
+    <!-- BLOCO 1: HEADER (AZUL SAFIRA)                -->
+    <!-- ============================================ -->
+    <header class="hero">
+        <div class="container">
+            <!-- Logo -->
+            <div class="logo">
+                <span class="logo-icon">💎</span>
+                <span class="logo-text">Web Safira</span>
+            </div>
+            
+            <!-- Título -->
+            <h1 class="hero-title">O que você procura hoje?</h1>
+            <p class="hero-subtitle">Encontre vagas, notícias e utilidades da sua cidade</p>
+            
+            <!-- Barra de Busca -->
+            <div class="search-container">
+                <input type="text" id="searchInput" class="search-input" 
+                       placeholder="Digite o que precisa...">
+                <button id="searchButton" class="search-button">
+                    🔍 Buscar
+                </button>
+            </div>
+            
+            <!-- Atalhos Rápidos -->
+            <div class="quick-links">
+                <a href="#vagas" class="quick-link quick-link-green">💼 Vagas</a>
+                <a href="#utilidades" class="quick-link quick-link-blue">🌤️ Clima</a>
+                <a href="#utilidades" class="quick-link quick-link-blue">🚌 Ônibus</a>
+                <a href="#utilidades" class="quick-link quick-link-blue">📞 Telefones</a>
+                <a href="#fofocas" class="quick-link quick-link-amber">🔥 Destaques</a>
+            </div>
+        </div>
+    </header>
+    
+    <!-- ============================================ -->
+    <!-- BLOCO 2: BENTO GRID                         -->
+    <!-- ============================================ -->
+    <main class="container">
+        <div class="grid-2cols">
+            
+            <!-- 🟩 BLOCO: VAGAS (Verde Esmeralda) -->
+            <section class="card card-green" id="vagas">
+                <div class="card-header">
+                    <span class="card-icon">💼</span>
+                    <h2 class="card-title">Últimas Vagas</h2>
+                    <span class="card-badge badge-green">🔴 2 novas</span>
+                </div>
+                <div class="card-body">
+                    <div class="item">
+                        <div class="item-title">Auxiliar Administrativo</div>
+                        <div class="item-desc">Empresa X - Tabira/PE</div>
+                        <div class="item-price">R$ 1.800,00</div>
+                        <a href="#" class="item-link link-green">Ver detalhes →</a>
+                    </div>
+                    <div class="item">
+                        <div class="item-title">Motorista</div>
+                        <div class="item-desc">Empresa Y - Tabira/PE</div>
+                        <div class="item-price">R$ 2.200,00</div>
+                        <a href="#" class="item-link link-green">Ver detalhes →</a>
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <a href="#" class="footer-link footer-link-green">Ver todas as vagas →</a>
+                </div>
+            </section>
+            
+            <!-- 🟧 BLOCO: FOFOCAS (Laranja Âmbar) -->
+            <section class="card card-amber" id="fofocas">
+                <div class="card-header">
+                    <span class="card-icon">🔥</span>
+                    <h2 class="card-title">Fofoca da Semana</h2>
+                    <span class="card-badge badge-amber">🆕 Quente</span>
+                </div>
+                <div class="card-body">
+                    <div class="item">
+                        <div class="item-title">O que aconteceu na praça ontem?</div>
+                        <div class="item-desc">Moradores relatam movimento estranho...</div>
+                        <a href="#" class="item-link link-amber">Ler mais →</a>
+                    </div>
+                    <div class="item">
+                        <div class="item-title">Nova loja vai abrir no centro</div>
+                        <div class="item-desc">Empresário confirma investimento...</div>
+                        <a href="#" class="item-link link-amber">Ler mais →</a>
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <a href="#" class="footer-link footer-link-amber">Ver mais fofocas →</a>
+                </div>
+            </section>
+            
+        </div>
+        
+        <!-- ============================================ -->
+        <!-- BLOCO: NOTÍCIAS (Azul Safira)                -->
+        <!-- ============================================ -->
+        <section class="card card-blue noticias-section">
+            <div class="card-header">
+                <span class="card-icon">📰</span>
+                <h2 class="card-title">Notícias da Cidade</h2>
+            </div>
+            <div class="card-body">
+                <div class="item">
+                    <span class="tag tag-blue">Política</span>
+                    <div class="item-title">Prefeito anuncia nova obra</div>
+                    <div class="item-desc">Investimento de R$ 2 milhões em infraestrutura...</div>
+                    <a href="#" class="item-link link-blue">Leia mais →</a>
+                </div>
+                <div class="item">
+                    <span class="tag tag-blue">Saúde</span>
+                    <div class="item-title">Hospital recebe novos equipamentos</div>
+                    <div class="item-desc">Equipamentos vão beneficiar toda a região...</div>
+                    <a href="#" class="item-link link-blue">Leia mais →</a>
+                </div>
+                <div class="item">
+                    <span class="tag tag-blue">Educação</span>
+                    <div class="item-title">Escolas municipais abrem vagas</div>
+                    <div class="item-desc">Inscrições abertas até o dia 30...</div>
+                    <a href="#" class="item-link link-blue">Leia mais →</a>
+                </div>
+            </div>
+            <div class="card-footer">
+                <a href="#" class="footer-link footer-link-blue">Ver todas as notícias →</a>
+            </div>
+        </section>
+        
+        <!-- ESPAÇO PARA ANÚNCIOS -->
+        <div class="ad-placeholder">
+            <p>📢 Espaço para Anúncio (Google AdSense)</p>
+            <p class="ad-sub">Este espaço será preenchido quando aprovado</p>
+        </div>
+        
+    </main>
+    
+    <!-- ============================================ -->
+    <!-- RODAPÉ                                      -->
+    <!-- ============================================ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h3 class="footer-title">💎 Web Safira</h3>
+                    <p class="footer-text">Seu portal de utilidades e serviços locais.</p>
+                </div>
+                <div>
+                    <h4 class="footer-heading">Links Rápidos</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Início</a></li>
+                        <li><a href="#">Notícias</a></li>
+                        <li><a href="#">Vagas</a></li>
+                        <li><a href="#">Utilidades</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-heading">Contato</h4>
+                    <p class="footer-text">📧 contato@websafira.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 Web Safira. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- JAVASCRIPT (ARQUIVO SEPARADO) -->
+    <script src="script.js"></script>
+    
+</body>
+</html>
